@@ -1,2 +1,0 @@
-# RickAndMoroty
-# RickAndMoroty
